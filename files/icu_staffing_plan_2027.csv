@@ -1,0 +1,6 @@
+hospital_name,department_name,staffed_beds_now,licensed_beds,beds_to_open,open_from,annual_cost_per_bed_usd
+Kindwell General Hospital,ICU,24,30,3,2027-04-01,1150000
+Kindwell Northgate Hospital,ICU,10,12,1,2027-04-01,1080000
+Kindwell Eastbrook Hospital,ICU,9,11,1,2027-04-01,1080000
+Kindwell Southmere Hospital,ICU,11,14,1,2027-04-01,1080000
+Kindwell Westridge Hospital,ICU,8,10,0,2027-04-01,1080000
